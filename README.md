@@ -5,6 +5,10 @@
 ## Quick way to install everything. use a script that i made for you:
 
 ```
+git clone https://github.com/simaon78i-sandbox/FastApi_Book_Store.git
+
+cd FastApi_Book_Store
+
 ./runscript.ps1
 ```
 
