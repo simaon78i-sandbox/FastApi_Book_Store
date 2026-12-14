@@ -20,6 +20,10 @@ docker desktop start
 docker run --name kodkod-mysql -e MYSQL_ROOT_PASSWORD=kodkod -e MYSQL_DATABASE=school -p 3306:3306 -d mysql:8.4
 write-host "OK✅"
 
+Start-Sleep -Seconds 25
+
+Write-Host "MySQL is ready!"
+
 write-host "================================="
 write-host "Runing the server..."
 write-host "Open Swagger UI to see the project"
