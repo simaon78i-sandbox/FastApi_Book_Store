@@ -11,9 +11,6 @@ cd FastApi_Book_Store
 
 ./runscript.ps1
 ```
-``
-YHYHYH
-``
 
 ## If you are insist not using it. welcome to the long way (:
 
