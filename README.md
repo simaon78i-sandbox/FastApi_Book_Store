@@ -41,10 +41,6 @@ docker run --name kodkod-mysql -e MYSQL_ROOT_PASSWORD=kodkod -e MYSQL_DATABASE=s
 mysql:8.4
 ```
 
-Start-Sleep -Seconds 2
-
-Write-Host "MySQL is ready!"
-
 ### Lastlly you can run the server and use the UI Swagger in this link-> [UI_SWAGGER](http://127.0.0.1:8000/docs)
 
 
