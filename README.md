@@ -48,7 +48,7 @@ mysql:8.4
 uvicorn main:app --reload
 ```
 
-### Note! you can get to the link using ctrl+c but only after the server is runing in the previous command.Also the table will be created with 5 users in it.
+### Note! you can get to the link by clicking it but only after the server is runing in the previous command.Also the table will be created with 5 users in it.
 
 ### Author:Shimon Ifrach 
 
