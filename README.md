@@ -12,6 +12,10 @@ cd FastApi_Book_Store
 ./runscript.ps1
 ```
 
+`
+blah
+`
+
 ## If you are insist not using it. welcome to the long way (:
 
 ### install the project packages
